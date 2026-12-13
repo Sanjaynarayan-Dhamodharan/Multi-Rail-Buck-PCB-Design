@@ -1,0 +1,50 @@
+Qty,References,Value,Footprint
+1,J1,VIN 48V IN,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+2,C1 C2,100uF 100V,Capacitor_SMD:CP_Elec_10x10
+2,U1 U2,TPS54560DDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias
+1,L1,27uH 8A,Inductor_SMD:L_Bourns_SRR1260
+2,D1 D2,Schottky 100V 5A,Diode_SMD:D_SMC
+5,C3 C14 C23 C30 C37,100nF 50V,Capacitor_SMD:C_0603_1608Metric
+9,C4 C5 C6 C7 C15 C16 C17 C38 C39,4.7uF 100V X7R,Capacitor_SMD:C_1210_3225Metric
+4,C8 C9 C10 C11,22uF 50V X7R,Capacitor_SMD:C_1210_3225Metric
+3,R1 R7 R13,243k,Resistor_SMD:R_0603_1608Metric
+5,R2 R8 R14 R21 R27,1.18M,Resistor_SMD:R_0603_1608Metric
+5,R3 R9 R15 R22 R28,39.2k,Resistor_SMD:R_0603_1608Metric
+1,R4,340k,Resistor_SMD:R_0603_1608Metric
+5,R5 R11 R18 R24 R30,10k,Resistor_SMD:R_0603_1608Metric
+1,R6,93.1k,Resistor_SMD:R_0603_1608Metric
+1,C12,1.8nF 50V,Capacitor_SMD:C_0603_1608Metric
+1,C13,10pF C0G,Capacitor_SMD:C_0603_1608Metric
+1,J2,OUT 28 V / 5 A,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,L2,22uH 6.5A,Inductor_SMD:L_Bourns_SRR1260
+3,C18 C19 C20,22uF 25V X7R,Capacitor_SMD:C_1210_3225Metric
+1,R10,140k,Resistor_SMD:R_0603_1608Metric
+1,R12,43.2k,Resistor_SMD:R_0603_1608Metric
+1,C21,2.2nF 50V,Capacitor_SMD:C_0603_1608Metric
+1,C22,18pF C0G,Capacitor_SMD:C_0603_1608Metric
+1,J3,OUT 12 V / 4 A,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+3,U3 U4 U5,TPS54360DDA,Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias
+1,L3,120uH 1.5A,Inductor_SMD:L_Bourns_SRR1260
+3,D3 D4 D5,Schottky 100V 3A,Diode_SMD:D_SMB
+4,C24 C25 C31 C32,2.2uF 100V X7R,Capacitor_SMD:C_1210_3225Metric
+2,C26 C27,10uF 50V X7R,Capacitor_SMD:C_1210_3225Metric
+1,R16,23.2k,Resistor_SMD:R_0603_1608Metric
+1,R17,267k,Resistor_SMD:R_0603_1608Metric
+1,JP1,Bridge = 22.2V,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm
+1,R19,20.5k,Resistor_SMD:R_0603_1608Metric
+2,C28 C35,12nF 50V,Capacitor_SMD:C_0603_1608Metric
+1,C29,39pF C0G,Capacitor_SMD:C_0603_1608Metric
+1,J4,OUT 22.2 V or 24 V / 0.82 A,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,L4,39uH 1.5A,Inductor_SMD:L_Bourns_SRR1260
+5,C33 C34 C40 C41 C42,22uF 16V X7R,Capacitor_SMD:C_1210_3225Metric
+2,R20 R26,324k,Resistor_SMD:R_0603_1608Metric
+2,R23 R29,52.3k,Resistor_SMD:R_0603_1608Metric
+1,R25,10.7k,Resistor_SMD:R_0603_1608Metric
+1,C36,100pF C0G,Capacitor_SMD:C_0603_1608Metric
+1,J5,OUT 5 V / 1 A,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+1,L5,15uH 3.6A,Inductor_SMD:L_Bourns_SRR1260
+1,R31,16.2k,Resistor_SMD:R_0603_1608Metric
+1,C43,4.7nF 50V,Capacitor_SMD:C_0603_1608Metric
+1,C44,68pF C0G,Capacitor_SMD:C_0603_1608Metric
+1,J6,OUT 5 V / 2.5 A,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+4,H1 H2 H3 H4,Mounting hole M3,MountingHole:MountingHole_3.2mm_M3
